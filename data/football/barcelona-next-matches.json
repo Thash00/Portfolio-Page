@@ -45,7 +45,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-03T05:20:30Z",
+      "lastUpdated": "2026-12-04T05:20:29Z",
       "homeTeam": {
         "id": 81,
         "name": "FC Barcelona",
@@ -104,7 +104,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-03T05:20:29Z",
+      "lastUpdated": "2026-12-04T05:20:28Z",
       "homeTeam": {
         "id": 81,
         "name": "FC Barcelona",
@@ -163,7 +163,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-03T05:20:30Z",
+      "lastUpdated": "2026-12-04T05:20:29Z",
       "homeTeam": {
         "id": 84,
         "name": "Málaga CF",
@@ -222,7 +222,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-03T05:20:30Z",
+      "lastUpdated": "2026-12-04T05:20:29Z",
       "homeTeam": {
         "id": 81,
         "name": "FC Barcelona",
@@ -281,7 +281,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-03T05:20:30Z",
+      "lastUpdated": "2026-12-04T05:20:29Z",
       "homeTeam": {
         "id": 80,
         "name": "RCD Espanyol de Barcelona",
@@ -317,5 +317,5 @@
   "ok": true,
   "endpoint": "next-matches",
   "sourceUrl": "https://api.football-data.org/v4/teams/81/matches?status=SCHEDULED&limit=5",
-  "generatedAt": "2026-12-03T06:18:29Z"
+  "generatedAt": "2026-12-04T07:31:25Z"
 }
