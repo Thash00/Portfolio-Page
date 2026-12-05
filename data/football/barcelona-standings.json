@@ -107,25 +107,6 @@
         {
           "position": 5,
           "team": {
-            "id": 263,
-            "name": "Deportivo Alavés",
-            "shortName": "Alavés",
-            "tla": "ALA",
-            "crest": "https://crests.football-data.org/263.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 6,
-          "draw": 4,
-          "lost": 5,
-          "points": 22,
-          "goalsFor": 21,
-          "goalsAgainst": 19,
-          "goalDifference": 2
-        },
-        {
-          "position": 6,
-          "team": {
             "id": 559,
             "name": "Sevilla FC",
             "shortName": "Sevilla FC",
@@ -143,7 +124,7 @@
           "goalDifference": 0
         },
         {
-          "position": 7,
+          "position": 6,
           "team": {
             "id": 92,
             "name": "Real Sociedad de Fútbol",
@@ -160,6 +141,25 @@
           "goalsFor": 25,
           "goalsAgainst": 31,
           "goalDifference": -6
+        },
+        {
+          "position": 7,
+          "team": {
+            "id": 263,
+            "name": "Deportivo Alavés",
+            "shortName": "Alavés",
+            "tla": "ALA",
+            "crest": "https://crests.football-data.org/263.png"
+          },
+          "playedGames": 15,
+          "form": null,
+          "won": 5,
+          "draw": 5,
+          "lost": 5,
+          "points": 20,
+          "goalsFor": 22,
+          "goalsAgainst": 21,
+          "goalDifference": 1
         },
         {
           "position": 8,
@@ -230,12 +230,12 @@
           "playedGames": 15,
           "form": null,
           "won": 4,
-          "draw": 4,
-          "lost": 7,
-          "points": 16,
-          "goalsFor": 14,
-          "goalsAgainst": 15,
-          "goalDifference": -1
+          "draw": 5,
+          "lost": 6,
+          "points": 17,
+          "goalsFor": 16,
+          "goalsAgainst": 16,
+          "goalDifference": 0
         },
         {
           "position": 12,
@@ -414,5 +414,5 @@
   "ok": true,
   "endpoint": "standings",
   "sourceUrl": "https://api.football-data.org/v4/competitions/PD/standings",
-  "generatedAt": "2026-12-04T20:20:30Z"
+  "generatedAt": "2026-12-05T06:09:40Z"
 }
