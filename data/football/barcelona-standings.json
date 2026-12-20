@@ -43,9 +43,9 @@
           "draw": 0,
           "lost": 1,
           "points": 51,
-          "goalsFor": 70,
+          "goalsFor": 71,
           "goalsAgainst": 18,
-          "goalDifference": 52
+          "goalDifference": 53
         },
         {
           "position": 2,
@@ -158,8 +158,8 @@
           "lost": 9,
           "points": 25,
           "goalsFor": 28,
-          "goalsAgainst": 36,
-          "goalDifference": -8
+          "goalsAgainst": 37,
+          "goalDifference": -9
         },
         {
           "position": 8,
@@ -414,5 +414,5 @@
   "ok": true,
   "endpoint": "standings",
   "sourceUrl": "https://api.football-data.org/v4/competitions/PD/standings",
-  "generatedAt": "2026-12-19T20:54:02Z"
+  "generatedAt": "2026-12-20T03:45:36Z"
 }
