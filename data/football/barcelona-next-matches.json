@@ -222,7 +222,7 @@
       "matchday": 7,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-20T10:20:26Z",
+      "lastUpdated": "2026-12-20T20:20:19Z",
       "homeTeam": {
         "id": 498,
         "name": "Sporting Clube de Portugal",
@@ -317,5 +317,5 @@
   "ok": true,
   "endpoint": "next-matches",
   "sourceUrl": "https://api.football-data.org/v4/teams/81/matches?status=SCHEDULED&limit=5",
-  "generatedAt": "2026-12-20T16:51:56Z"
+  "generatedAt": "2026-12-20T21:07:11Z"
 }
